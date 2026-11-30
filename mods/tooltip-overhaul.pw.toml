@@ -1,13 +1,13 @@
 name = "Tooltip Overhaul"
-filename = "tooltipoverhaul-forge-1.20.1-2.1.0.jar"
+filename = "tooltipoverhaul-forge-1.20.1-2.1.1.jar"
 side = "client"
 
 [download]
 hash-format = "sha1"
-hash = "a38a2ddf22ca2b325da3ddd2932ea9dc69781358"
+hash = "2c87f493b19458d2528efa9e480dc3d734682ad6"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9491812
+file-id = 9819232
 project-id = 1327508
