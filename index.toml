@@ -10,7 +10,7 @@ hash = "60c817914a5e69f51c283db817e9f23a6b5ed91e2fd7ef23d16620bf7fd6fa1a"
 
 [[files]]
 file = "complementary-reimagined.pw.toml"
-hash = "b07466d4ede9dfa64e539242042ed6a0aeff094a4acb1901c1605b15a57c147a"
+hash = "9f6038c878121e4c49ccc1494c3f8e9f999614e089207263c9920ce5bb94cc1b"
 metafile = true
 
 [[files]]
@@ -290,7 +290,7 @@ metafile = true
 
 [[files]]
 file = "mods/guard-villagers.pw.toml"
-hash = "cfd6e4b9eb13eb30b49a629c7ed92e87d16b700589e95af795e9a7bfe2854998"
+hash = "5a0d060a61b2d1eb05c73d66415841c2b6b00e577c1f5932512053e6fdf43917"
 metafile = true
 
 [[files]]
@@ -330,7 +330,7 @@ metafile = true
 
 [[files]]
 file = "mods/integrated-api.pw.toml"
-hash = "690d67420fb4b19112d941e4ddad423328bcf55b54abe6b312186631bdaa5f2b"
+hash = "52c030399a16aab2117e39c0c45209b297932820940e1d6ee2f3666c73655879"
 metafile = true
 
 [[files]]
@@ -425,7 +425,7 @@ metafile = true
 
 [[files]]
 file = "mods/minecolonies.pw.toml"
-hash = "1a532b32c3919e3eb8f47e29296625ab2f8acbe8c2322b8445f0ee013e66611e"
+hash = "2bb0bacf9e9826822d3e7fd1b134db6e79701dc0732d8e97bb7bf3134b50e980"
 metafile = true
 
 [[files]]
@@ -565,17 +565,17 @@ metafile = true
 
 [[files]]
 file = "mods/sophisticated-backpacks.pw.toml"
-hash = "47c62cd1747a6cfe5c8fc2a457ce19a6740be323b099b9a78426790a161f9bc2"
+hash = "3a1426f78c9878adef905f47f24ded781993fa7ff34a1ce8ed9d5fe7c238dbe7"
 metafile = true
 
 [[files]]
 file = "mods/sophisticated-core.pw.toml"
-hash = "cb52966dd4b590bed93c6f14fac7ca740c263c9683e9f8c5f7799710611debdb"
+hash = "aa0c86ca85d049ef9b22ba6c6b7999bbd037e5aa2419728f7b4bce01cac2bb19"
 metafile = true
 
 [[files]]
 file = "mods/sophisticated-storage.pw.toml"
-hash = "de468f8ca8cd873a91f2cb8040d7c2905b2ce1cd5dcfce6b01b5f093f587e387"
+hash = "e7a4d891d2af310cd34ec89235490605734361194e4b2752f97f632080838ae7"
 metafile = true
 
 [[files]]
@@ -595,7 +595,7 @@ metafile = true
 
 [[files]]
 file = "mods/subtle-effects.pw.toml"
-hash = "0e9bd4ab31b319014bb607077da74e8c4bf62fdbd2f15286ed2de0cfe3ce727b"
+hash = "acf288f04d7a0b38254861b0f85353e3b4840ea2f259015535460d6e61d5fa32"
 metafile = true
 
 [[files]]
@@ -765,7 +765,7 @@ metafile = true
 
 [[files]]
 file = "resourcepacks/modded-omelet.pw.toml"
-hash = "78f972534cc824cfbafc40c412214fb0506e9a1a070aece1b1d3fb883f54369a"
+hash = "ec741a0ff8a3730e517fe5fe475f7c11bd763229f999daa04e6ab73077f984e5"
 metafile = true
 
 [[files]]
