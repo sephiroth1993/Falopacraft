@@ -105,7 +105,7 @@ metafile = true
 
 [[files]]
 file = "mods/carry-on.pw.toml"
-hash = "ba1bdad41e3c9ec131330f048fc6f9bcb753ca3e9bfa1e41d60d6ca11afbc2e6"
+hash = "cdc291472705905f2a964adf011c77402983d8f650fa3d5eb2d4c57863da60d1"
 metafile = true
 
 [[files]]
@@ -175,7 +175,7 @@ metafile = true
 
 [[files]]
 file = "mods/doggy-talents-next.pw.toml"
-hash = "1f6205e64db7a5ddcdf4ab5d2494cda5ec9cacfb02cd467fbed1454d389cb74b"
+hash = "854efbcc8b3f4afc4d894d792e8ff45522d0d52f9baa0cace71f7545ceb1e95c"
 metafile = true
 
 [[files]]
@@ -205,12 +205,12 @@ metafile = true
 
 [[files]]
 file = "mods/entity-model-features.pw.toml"
-hash = "6007d0e104b02cb687438df031bf28e45a24189acafa0b9b2696b893b185bd57"
+hash = "18f47efe522990f1037ce940b00f2bb830f6f71c2c1ec651d87f4a2057ef0a4b"
 metafile = true
 
 [[files]]
 file = "mods/entity-texture-features-fabric.pw.toml"
-hash = "098ec49cc1f557c2541557a3e251df920635ffb88dd185f4bc9d55e1f19710a9"
+hash = "ca08478725920c6b4cc66c348034b420c5fe87a5ec9911d7922de77d1bce06e7"
 metafile = true
 
 [[files]]
@@ -290,7 +290,7 @@ metafile = true
 
 [[files]]
 file = "mods/guard-villagers.pw.toml"
-hash = "5a0d060a61b2d1eb05c73d66415841c2b6b00e577c1f5932512053e6fdf43917"
+hash = "ee7c3e483f47dd6934746a29f69acd884af907e1867d480a0820b65702af9e51"
 metafile = true
 
 [[files]]
@@ -335,12 +335,12 @@ metafile = true
 
 [[files]]
 file = "mods/irons-lib.pw.toml"
-hash = "409086d6a166d0b9a04f96b72fae99d234182705144ead31cd591e827270fd6e"
+hash = "c22e93ce5b59fa80b6626ae983d256a340d87ce57624fc43761aed6879a7d1bf"
 metafile = true
 
 [[files]]
 file = "mods/irons-spells-n-spellbooks.pw.toml"
-hash = "dd07094076ab512b08f62239b2d07e458e151a478a8ba839e880b4a79b8d2b4f"
+hash = "c3e03dd83cd251a5156205e40d83a67e706665855375b0db1e440f9e4c7f5a1c"
 metafile = true
 
 [[files]]
@@ -350,7 +350,7 @@ metafile = true
 
 [[files]]
 file = "mods/jade.pw.toml"
-hash = "a2277a000bcab08a8e0939dae7c8ef3b1db5327e2fa7bd37919e4e2f1b3c174d"
+hash = "2908739ce311577da4194fd74498ed37baf1e546f716736c1b408a20a7c92b70"
 metafile = true
 
 [[files]]
@@ -405,7 +405,7 @@ metafile = true
 
 [[files]]
 file = "mods/lootr.pw.toml"
-hash = "e8b4876d403b4f4daab64bad9704a5b271a33031d1ff8d19d23ebd1e3b8dd39a"
+hash = "7695faaa8b2ebb26699dcc75ff0d8e54da6c5584c44e362e3319f68265563342"
 metafile = true
 
 [[files]]
@@ -425,7 +425,7 @@ metafile = true
 
 [[files]]
 file = "mods/minecolonies.pw.toml"
-hash = "2bb0bacf9e9826822d3e7fd1b134db6e79701dc0732d8e97bb7bf3134b50e980"
+hash = "6450923b795f9d5b11c1c634e43c326e7170f98510b05836dc4fd66fdffde4b3"
 metafile = true
 
 [[files]]
@@ -505,7 +505,7 @@ metafile = true
 
 [[files]]
 file = "mods/ping-wheel.pw.toml"
-hash = "6d01bc9f8f0b705c9d8a8020849393145648602dd2bfb2dbc28b36d965a16a5a"
+hash = "f9eadfe8ab4ec4127ec5718a318bb43fd9309314691e2ddf2e5b346f2f41481a"
 metafile = true
 
 [[files]]
@@ -545,7 +545,7 @@ metafile = true
 
 [[files]]
 file = "mods/selene.pw.toml"
-hash = "7f073e56ebad4ad34119c1502b62f9e70526bbe6e8a8550a6bffdaebcda45aa1"
+hash = "69fe56d2b9c2c1689e8bc90722b539ce888432c27bbe848e8256f65565600011"
 metafile = true
 
 [[files]]
@@ -570,12 +570,12 @@ metafile = true
 
 [[files]]
 file = "mods/sophisticated-core.pw.toml"
-hash = "a32c44d4d4236ab91b2ad6184057abc1df6945679ea5ed93b2bd28b80b74b4c9"
+hash = "abd530be90a1595d5d741811bc472cf5054f0b1f034be3482c38416b40b1f750"
 metafile = true
 
 [[files]]
 file = "mods/sophisticated-storage.pw.toml"
-hash = "b4e1d6a330d32a770d6e909a1d143123b95a59010ca884a5d1754cbd144a0aac"
+hash = "fea3f8e72bebaaa6b13f5293e4be4094db96dbaf34491f6b7dd5e3f53afaeb7d"
 metafile = true
 
 [[files]]
@@ -590,7 +590,7 @@ metafile = true
 
 [[files]]
 file = "mods/structurize.pw.toml"
-hash = "6d97c8536f327bbc23c02fdf331fe6051bb93fea63895cbe7d3d45fafc5eae2f"
+hash = "203aca225cc75e0b251c370d4b2a2114524dcd72749db1aaeab731e27565ab69"
 metafile = true
 
 [[files]]

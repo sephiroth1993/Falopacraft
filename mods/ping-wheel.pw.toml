@@ -1,13 +1,13 @@
 name = "Ping Wheel"
-filename = "Ping-Wheel-1.12.1-forge-1.20.1.jar"
+filename = "Ping-Wheel-1.13.0-forge-1.20.1.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "54a5964c89ed073a2856d22799ceb174febd9329"
+hash = "f20242fdb90572555bffd518a6da011c92dad84e"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 7409916
+file-id = 10473876
 project-id = 734339

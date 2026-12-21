@@ -1,13 +1,13 @@
 name = "Doggy Talents Next"
-filename = "DoggyTalentsNext-1.20.1-1.19.3.jar"
+filename = "DoggyTalentsNext-1.20.1-1.19.4-beta1.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "77e2b8a0bb3f73b3927e89da462e45ffdb979a51"
+hash = "d0c98b8b767f70c3502c3b2f7a70861d1b38b190"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9916666
+file-id = 10453541
 project-id = 694492
