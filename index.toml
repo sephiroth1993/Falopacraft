@@ -95,7 +95,7 @@ metafile = true
 
 [[files]]
 file = "mods/botania.pw.toml"
-hash = "d90321c5b93cac899c833140d215b98dcd30504e4807e56b05a9f677fd1c3fff"
+hash = "1c9dae846622463fdcf1a668601d2823e496a53c631fd8fd7cfb7bd910bdda24"
 metafile = true
 
 [[files]]
@@ -105,12 +105,12 @@ metafile = true
 
 [[files]]
 file = "mods/carry-on.pw.toml"
-hash = "cdc291472705905f2a964adf011c77402983d8f650fa3d5eb2d4c57863da60d1"
+hash = "34641e1f4f41ce7774ed0136ab1d14642a9947a26a2f6d089dddd5617b52a39b"
 metafile = true
 
 [[files]]
 file = "mods/chat-heads.pw.toml"
-hash = "ebcc4d25891c6fcf456064ca2591b02c0cb4c4f03aee96290f94dfea97d5275c"
+hash = "5da30b83dbb797218f7010f7c72cc8434a0a8c4b59c901164edad1ae9aa26273"
 metafile = true
 
 [[files]]
@@ -175,7 +175,7 @@ metafile = true
 
 [[files]]
 file = "mods/doggy-talents-next.pw.toml"
-hash = "854efbcc8b3f4afc4d894d792e8ff45522d0d52f9baa0cace71f7545ceb1e95c"
+hash = "eb5b6ef04b94902c7095f497536d9a12c12cc7694ab9a9d3c7061594fd5a2b5e"
 metafile = true
 
 [[files]]
@@ -425,7 +425,7 @@ metafile = true
 
 [[files]]
 file = "mods/minecolonies.pw.toml"
-hash = "6450923b795f9d5b11c1c634e43c326e7170f98510b05836dc4fd66fdffde4b3"
+hash = "a24ac6507c5316286d3d56b6ced3c117d9cc18980334d33c60d60b4aecbe9c54"
 metafile = true
 
 [[files]]
@@ -505,7 +505,7 @@ metafile = true
 
 [[files]]
 file = "mods/ping-wheel.pw.toml"
-hash = "f9eadfe8ab4ec4127ec5718a318bb43fd9309314691e2ddf2e5b346f2f41481a"
+hash = "00aa5e2261337cbb258ca5b0dc2d0e0ec685c516ad7fe0e96105d8b8d217d8c8"
 metafile = true
 
 [[files]]
@@ -545,7 +545,7 @@ metafile = true
 
 [[files]]
 file = "mods/selene.pw.toml"
-hash = "69fe56d2b9c2c1689e8bc90722b539ce888432c27bbe848e8256f65565600011"
+hash = "a64508e4efaffc08dbbac202b048ab0d092decc40ea7a29a6b5183192c092a6a"
 metafile = true
 
 [[files]]
@@ -565,17 +565,17 @@ metafile = true
 
 [[files]]
 file = "mods/sophisticated-backpacks.pw.toml"
-hash = "083c82131c5d1fb03b86557ea966cef59e5639eeacfd7e0725deb4ed9db601c9"
+hash = "c2a58107b97124a6f393124da9d16cf7e13d2ce3e103f533e4ccf41aaf8ddfd0"
 metafile = true
 
 [[files]]
 file = "mods/sophisticated-core.pw.toml"
-hash = "abd530be90a1595d5d741811bc472cf5054f0b1f034be3482c38416b40b1f750"
+hash = "619a66453956a958672e4b1b3cfa9ec712be92e6278a9da41fbe806b25d5c66f"
 metafile = true
 
 [[files]]
 file = "mods/sophisticated-storage.pw.toml"
-hash = "fea3f8e72bebaaa6b13f5293e4be4094db96dbaf34491f6b7dd5e3f53afaeb7d"
+hash = "6f2574b6becd674567913ef5db02e51d8f0deb67f73de5d579dffe80ecdc0842"
 metafile = true
 
 [[files]]
@@ -755,7 +755,7 @@ metafile = true
 
 [[files]]
 file = "resourcepacks/fresh-animations.pw.toml"
-hash = "6616ccb2cfa65c753a6791ec74c30bf7ce84c80b7a535e5c1a04b7c43f8ccc38"
+hash = "249ef8c6b4e3c4e6e106bc25cf139d2fe3ccbbfe8843fb2b240c665e0c31ab61"
 metafile = true
 
 [[files]]

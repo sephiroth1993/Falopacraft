@@ -1,13 +1,13 @@
 name = "Carry On"
-filename = "carryon-forge-1.20.1-2.1.5.jar"
+filename = "carryon-forge-1.20.1-2.1.6.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "d469f3182e9bd4b226172d23c830dff076610227"
+hash = "9a2accc1c12fb72e9c295b3a8b9fc32eb7eea19d"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 10474997
+file-id = 10506432
 project-id = 274259
